@@ -1,0 +1,12 @@
+
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(á²Œ˜úÿÿÿÿ8ÚÎ˜¤•2J$59e24029-73ba-46d4-a4bb-73ab97e2b336
+r	java:S106
+"+Replace this use of System.out by a logger.(Ø×Óáøÿÿÿÿ8ìÎ˜¤•2J$87b18764-8b6b-456b-ba7e-c4a86451a8e0
+~	java:S125"<This block of commented-out lines of code should be removed.(ÌÉ˜û8ÛØ›¤•2J$05d77a15-3803-4c34-82f8-5f2d170f2c4e
+‚
+java:S1161":Add the "@Override" annotation above this method signature(éÀØ¿üÿÿÿÿ8òÎ˜¤•2J$055c426c-7f41-447c-a626-38d5448a1b14
+~	java:S125"<This block of commented-out lines of code should be removed.(ò­ýú8¾Ó¤•2J$55705ad7-149d-44ea-8ee7-8f98e09ee3b0
+z
+java:S1854("7Remove this useless assignment to local variable "ppa".(‡ƒˆ8æ¹ž¤•2J$6f74835a-a5f5-483f-8d4c-28096eb0740a
+k
+java:S1481("(Remove this unused "ppa" local variable.(‡ƒˆ8ê¹ž¤•2J$1a814e29-b633-438a-8f28-c56371b21aef

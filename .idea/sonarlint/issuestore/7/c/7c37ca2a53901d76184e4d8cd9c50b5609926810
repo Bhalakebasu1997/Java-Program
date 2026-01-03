@@ -1,0 +1,15 @@
+
+˜	java:S117"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(Íª°¨ùÿÿÿÿ8¸İĞ„ğ1J$6ff312d1-0ac0-44e1-af81-23fe31120058
+“	java:S117"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(éŸ®8…ˆ¡õ1J$4cfbfcd3-f228-4439-afda-7799012a00a6
+œ	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(Æïª¹8ºİĞ„ğ1J$20217d8e-0c21-489d-835c-7014bbe15d0f
+¢
+java:S1149"_Replace the synchronized class "StringBuffer" by an unsynchronized one such as "StringBuilder".(§¼ïœ8ÆİĞ„ğ1J$a0f6c03e-c6a0-46cd-ac00-83303416ad6b
+m	java:S106"+Replace this use of System.out by a logger.(õë§8ĞİĞ„ğ1J$e321fa67-32ea-4f24-abc1-c0f2ad021bdd
+r	java:S106"+Replace this use of System.out by a logger.(Å­Ëİúÿÿÿÿ8ÑİĞ„ğ1J$a8823e95-44ba-4360-bad2-a9fff497d834
+ƒ	java:S125"<This block of commented-out lines of code should be removed.(ğĞ¾Æşÿÿÿÿ8ĞİĞ„ğ1J$a7cb5fc6-276e-4f10-ba54-b974824d9c3f
+m	java:S106"+Replace this use of System.out by a logger.(›Á©€8ÒİĞ„ğ1J$eabdc3d2-7ebd-4ef1-88c3-fae36c5f5745
+r	java:S106"+Replace this use of System.out by a logger.(š—“¿ÿÿÿÿÿ8ÔİĞ„ğ1J$35dfea81-e380-47da-b656-d3512d943b68
+m	java:S106!"+Replace this use of System.out by a logger.(±¤ª¹8¬÷¼ğ1J$577ffaf6-7788-4dc9-a7d9-19a4543c32c7
+~	java:S125$"<This block of commented-out lines of code should be removed.(“·°¬8ÕİĞ„ğ1J$313a27ba-3c50-457c-9ee1-ad00b4de533d
+„	java:S125‘"<This block of commented-out lines of code should be removed.(øÍ¬£úÿÿÿÿ8«÷¼ğ1J$6250d47d-6397-4b95-ab12-468a6ea540a6
+s	java:S106—"+Replace this use of System.out by a logger.(¡­ªÿüÿÿÿÿ8Óëˆ¡õ1J$623efc89-fe5d-40b1-800d-739e6b88854b

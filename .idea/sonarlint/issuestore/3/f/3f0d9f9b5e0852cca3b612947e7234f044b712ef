@@ -1,0 +1,13 @@
+
+w
+java:S3740"/Provide the parametrized type for this generic.(Ø¹·öÿÿÿÿÿ8ˆÎé¦õ1J$46e8d836-9185-49aa-ad12-43fac8f603b3
+w
+java:S3740"/Provide the parametrized type for this generic.(Ãññµýÿÿÿÿ8‰Îé¦õ1J$a6cce607-7892-4c69-bc94-4502919e7271
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(ŽÇžžûÿÿÿÿ8ŠÎé¦õ1J$c614d1a1-3a73-4b1c-b6af-41aa2e73a05f
+j
+java:S1481"'Remove this unused "va" local variable.(Ø ´ø8Ü–ƒ§õ1J$3626fac3-4f33-4983-a5c4-30bd61b162f3
+r	java:S106"+Replace this use of System.out by a logger.(Î¨Œåúÿÿÿÿ8¢Îé¦õ1J$60937d8f-bb67-42c1-bb27-266e2517c65b
+r	java:S106!"+Replace this use of System.out by a logger.(™Þôâúÿÿÿÿ8•Òë¦õ1J$a70237f9-7304-4432-96df-466756b3f2ec
+r	java:S106$"+Replace this use of System.out by a logger.(‚é€Þûÿÿÿÿ8þ¡ö¦õ1J$cf3706d5-83d3-4f08-b6b9-d803b5d712a7
+s
+java:S1128"+Remove this unused import 'java.util.List'.(Õë±Äøÿÿÿÿ8ÏµÝÄ‰2J$27b0916b-751f-438c-9716-41cd81082c2c

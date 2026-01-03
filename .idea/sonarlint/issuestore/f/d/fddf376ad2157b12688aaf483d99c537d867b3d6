@@ -1,0 +1,8 @@
+
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(òøÈÕýÿÿÿÿ8‚×«žÞ2J$1cb5cc15-bed8-45c8-9eea-f5f73638a248
+Ä
+java:S1186!"€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(¿•¥¶8©×«žÞ2J$b786b0d4-9d23-4688-aab6-a59dabf7f979
+r	java:S106"+Replace this use of System.out by a logger.(•ÝÑÌùÿÿÿÿ8Ò×«žÞ2J$17291e90-8a5d-4f67-ba53-2e21a7c03089
+ƒ	java:S125"<This block of commented-out lines of code should be removed.(ëŸýþÿÿÿÿ8Õ¯žÞ2J$7b0eb0d4-9bdd-4674-a9aa-3aa678203109
+m
+java:S1172!"*Remove this unused method parameter "arr".(¿•¥¶8á×«žÞ2J$ae9fa0da-114b-4a97-862b-4f07094bb575

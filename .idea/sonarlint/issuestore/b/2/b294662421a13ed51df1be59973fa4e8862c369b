@@ -1,0 +1,5 @@
+
+	java:S101"MRename this class name to match the regular expression '^[A-Z][a-zA-Z0-9]*$'.(£Ç—êûÿÿÿÿJ$b3f4faed-cca0-4aa7-a32e-126914f68012
+š	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(ÇûÿÿÿÿJ$12a614f5-e08c-4c58-a8d6-545f4576fb98
+|	java:S125"<This block of commented-out lines of code should be removed.(ô‘àŠüÿÿÿÿJ$70bc9008-40ed-407f-8f15-6391a2ee0bde
+e	java:S106"+Replace this use of System.out by a logger.(¦€VJ$46ed7e06-87ef-42ce-b7f1-75586e8eb474

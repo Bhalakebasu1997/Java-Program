@@ -1,0 +1,6 @@
+
+n	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(¬³Ü
+`
+java:S1854"ERemove this useless assignment to local variable "firstNonrepeating".(ÜÓõıÿÿÿÿ
+Q
+java:S1481"6Remove this unused "firstNonrepeating" local variable.(ÜÓõıÿÿÿÿ

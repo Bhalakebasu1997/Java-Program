@@ -1,0 +1,6 @@
+
+š	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(ÇûÿÿÿÿJ$998597cb-d048-4e0d-bca7-5d1c6f5b6703
+^
+java:S1659""Declare "reve" on a separate line.(½Ğ¦J$56f3151d-0878-4a27-9ca7-5e87a77e5ca6
+k	java:S106"+Replace this use of System.out by a logger.(ï‡¥¥ûÿÿÿÿJ$e00399d8-7021-42f9-9df6-4677e8b74783
+f	java:S106"+Replace this use of System.out by a logger.(Í‹·‘J$adbb2715-c3a9-434f-aab6-36b963b6123b

@@ -1,0 +1,24 @@
+
+	java:S101"MRename this class name to match the regular expression '^[A-Z][a-zA-Z0-9]*$'.(îñœĞüÿÿÿÿJ$205865da-e56e-4f03-ab62-740ea9fc8d0e
+š	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(æí›ØıÿÿÿÿJ$69d7d4aa-9dd0-4508-8bd5-af1b05f4a8ec
+Œ
+java:S3655#"PCall "Optional#isPresent()" or "!Optional#isEmpty()" before accessing the value.(î–ˆ´J$3f72137c-9eea-45ae-be72-7f94cff8f894
+Œ
+java:S3655("PCall "Optional#isPresent()" or "!Optional#isEmpty()" before accessing the value.(ëÂ ’J$9c23b7a4-d961-48ee-9028-87f4a9b09596
+w	java:S125"<This block of commented-out lines of code should be removed.(µÑ²ìJ$268e1181-e377-4f6b-946f-001884364443
+k	java:S106"+Replace this use of System.out by a logger.(ã¿¢ÔùÿÿÿÿJ$f50378c3-0228-445f-9a99-a8373b28a910
+f	java:S106"+Replace this use of System.out by a logger.(±¤ª¹J$ac902f7f-f277-4590-ac8e-7830e8c20732
+f	java:S106$"+Replace this use of System.out by a logger.(‡™‡ĞJ$26081264-17ef-433b-8676-ca2efb8d893e
+k	java:S106%"+Replace this use of System.out by a logger.(š—“¿ÿÿÿÿÿJ$4c456cd6-1e84-4448-8c88-3fd9bb7bb3db
+f	java:S106)"+Replace this use of System.out by a logger.(«­±J$6f3f0d2e-ebe7-4ea8-bea9-4575f9022ccb
+
+java:S6204+"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(“ÂïµJ$729dcba0-c1f9-44ff-bda3-6cec283a5935
+k	java:S106,"+Replace this use of System.out by a logger.(É™ÊùÿÿÿÿJ$086c31d2-6e3a-49ac-8d09-76f32c12d7fc
+f	java:S106."+Replace this use of System.out by a logger.(Øáğ¯J$e6676d37-221d-4316-ac8a-1361375d43a9
+f	java:S106/"+Replace this use of System.out by a logger.(¹ºèJ$f7fd76ad-57fe-4b3e-a2f0-f917b14dc5d9
+k	java:S1063"+Replace this use of System.out by a logger.(““¥ûÿÿÿÿJ$3df1f67c-566d-4881-a954-7ced96bd2acf
+k	java:S1066"+Replace this use of System.out by a logger.(œ–¦ùÿÿÿÿJ$768cea8c-8764-4589-a7ac-75f9ce7aea0d
+f	java:S1069"+Replace this use of System.out by a logger.(Ì•»­J$160ca3ac-c21b-41a0-ad4c-970f19e68a98
+e	java:S106<"+Replace this use of System.out by a logger.(€¦îJ$35f9c6ef-dca9-4dd2-9f7a-e1a3d42385ac
+|
+java:S1128";Remove this unused import 'com.sun.source.doctree.SeeTree'.(ÿâñîúÿÿÿÿJ$bc89ea78-047f-4c1a-8961-938e8387ad2f

@@ -1,0 +1,17 @@
+
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(Çûÿÿÿÿ8¶Ù°¥õ1J$a03e1a17-fa4f-46c3-bfae-3ee54f89aedb
+’
+java:S3655"PCall "Optional#isPresent()" or "!Optional#isEmpty()" before accessing the value.(ïÈw8éÙ°¥õ1J$8e5b9828-289e-4c7a-ab6c-f39996279102
+ƒ	java:S125"<This block of commented-out lines of code should be removed.(ë»†úûÿÿÿÿ8ğÙ°¥õ1J$e6f5991a-c210-40fd-97bd-90463831020a
+m	java:S106"+Replace this use of System.out by a logger.(«­±8õÙ°¥õ1J$8bb46e75-d20f-404e-b23d-e3e4f2bdc866
+m	java:S106"+Replace this use of System.out by a logger.(«òˆì8öÙ°¥õ1J$af2e8ec6-cfb5-41e4-afca-35644a2878d6
+ƒ	java:S125"<This block of commented-out lines of code should be removed.(õïÛèùÿÿÿÿ8öÙ°¥õ1J$6585c144-ce03-41b5-a664-f0c81e26c38d
+r	java:S106"+Replace this use of System.out by a logger.(š—“¿ÿÿÿÿÿ8ŒÚ°¥õ1J$5f292d82-51f8-4b5e-ac81-59eb222821eb
+ƒ	java:S125"<This block of commented-out lines of code should be removed.(†ÒëÌıÿÿÿÿ8Ú°¥õ1J$b4fff0a9-ea5b-4027-8a40-79d2d1ee2330
+m	java:S106"+Replace this use of System.out by a logger.(¬˜Ş‘8–Ú°¥õ1J$e5082326-0545-4eb7-935a-4fd622b36391
+r	java:S106"+Replace this use of System.out by a logger.(ùŒ…Éÿÿÿÿÿ8–Ú°¥õ1J$76ce5c03-091b-4a2c-a779-0074a3ddc342
+r	java:S106"+Replace this use of System.out by a logger.(ëª­šøÿÿÿÿ8šÚ°¥õ1J$8b32d99a-fb87-45be-879c-b86f874bf768
+~	java:S125!"<This block of commented-out lines of code should be removed.(‘Üã«8šÚ°¥õ1J$b56ec8ee-742a-485f-b461-9e816736de73
+ƒ	java:S125#"<This block of commented-out lines of code should be removed.(—Ûóäûÿÿÿÿ8›Ú°¥õ1J$06fb123d-157a-42b7-8fc3-967bb74a24ea
+€
+java:S1128"8Remove this unused import 'java.util.stream.Collectors'.(Óóº´úÿÿÿÿ8œÚ°¥õ1J$60fe555b-a7ff-4a5c-9857-7f05547be062

@@ -1,0 +1,13 @@
+
+	java:S101"MRename this class name to match the regular expression '^[A-Z][a-zA-Z0-9]*$'.(º´õÄüÿÿÿÿJ$11d3aba7-99e8-483c-ae16-a1bd123c29c1
+š	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(”àä“ÿÿÿÿÿJ$dda4d7c7-a993-4ede-a03a-5b49a82fddfa
+|	java:S125"<This block of commented-out lines of code should be removed.(ƒ”ÃçÿÿÿÿÿJ$61efed72-40a8-4525-8a61-4c988042e83e
+|	java:S125"<This block of commented-out lines of code should be removed.(ÑïÛÿøÿÿÿÿJ$6a21632e-5f13-48fa-98e4-1dae29794005
+k	java:S106 "+Replace this use of System.out by a logger.(”ÑÜÖùÿÿÿÿJ$cc169c6b-eedc-4465-b634-221b31183303
+k	java:S1063"+Replace this use of System.out by a logger.(š—“¿ÿÿÿÿÿJ$f6737a45-39d8-4b7e-a216-42bfb1e6f1a5
+
+java:S6204:"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(ã–ÛJ$914d1fea-85d6-4710-9150-308cafd6d9b0
+v
+java:S16129":Replace this lambda with method reference 'Entry::getKey'.(Š¨±ËJ$895585ad-57c0-4f8b-addc-15a8c4d967b4
+p
+java:S1128"4Remove this unused import 'java.util.stream.Stream'.(ó÷”J$b4b0b0aa-339a-42a4-8975-c75a775bf886

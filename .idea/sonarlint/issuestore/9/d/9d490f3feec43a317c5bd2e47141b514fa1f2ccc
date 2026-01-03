@@ -1,0 +1,15 @@
+
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(á²Œ˜úÿÿÿÿ8¤åò¢•2J$f9a6426e-ebc1-48d5-8283-b24701c7cde9
+Ä
+java:S1186
+"€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(ìÍš8°Ñû¢•2J$ded22edc-b585-4797-b794-346b4368b8db
+
+java:S1854"9Remove this useless assignment to local variable "child".(è¸øÿÿÿÿ8¯åò¢•2J$7adb78ed-a546-4c16-8657-b5b12bf79a88
+‚
+java:S1854":Remove this useless assignment to local variable "parent".(±¼‘×ÿÿÿÿÿ8ïÏô¢•2J$9cf27797-6633-4b30-9da2-8e9657fbdca1
+ƒ	java:S125"<This block of commented-out lines of code should be removed.(ƒÜ§üÿÿÿÿ8÷šƒ£•2J$bd6859f6-8978-48dd-8fc9-626a950ec2a2
+s
+java:S1481"+Remove this unused "parent" local variable.(±¼‘×ÿÿÿÿÿ8ºåò¢•2J$5f757014-3f67-4ed3-b3d3-a6332c488b4c
+r
+java:S1481"*Remove this unused "child" local variable.(è¸øÿÿÿÿ8óÏô¢•2J$ff71d1ad-d92a-4c76-a6a1-d88be96eb920
+~	java:S125"<This block of commented-out lines of code should be removed.(úå•í8¹Û‹£•2J$6b09c31a-6d09-4cbe-a0c5-1c1ff18497c4

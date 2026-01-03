@@ -1,0 +1,19 @@
+
+r	java:S106"+Replace this use of System.out by a logger.(ò‰ßÝÿÿÿÿÿ8·æ®ÿŠ2J$15fa386f-5b5a-4937-b6c8-b2d5e9b2f820
+~	java:S125"<This block of commented-out lines of code should be removed.(§«Ï‹8¸æ®ÿŠ2J$f4bcfdc8-0587-4641-9108-c9a22ea50ab1
+m	java:S106"+Replace this use of System.out by a logger.(†»ºµ8¹æ®ÿŠ2J$690ce870-b31b-4c65-bb55-5565aed3dfa1
+m	java:S106"+Replace this use of System.out by a logger.(ÉÒ¹„8ºæ®ÿŠ2J$1ccb1c20-a6ea-4c3a-8fb1-8e6a4998d2d1
+r	java:S106"+Replace this use of System.out by a logger.(§ñôÈýÿÿÿÿ8»æ®ÿŠ2J$074eab6a-84a1-4dc3-811d-3c570e8d5622
+r	java:S106"+Replace this use of System.out by a logger.(µÏ…èùÿÿÿÿ8¼æ®ÿŠ2J$8c61a1ce-1790-4c13-90eb-495b339eaa88
+ƒ	java:S125"<This block of commented-out lines of code should be removed.(ïªˆ‘üÿÿÿÿ8¾æ®ÿŠ2J$7f8df036-667c-4389-b694-cb00a7120d01
+~	java:S125"<This block of commented-out lines of code should be removed.(µëÂÌ8¾æ®ÿŠ2J$c9b2cc2d-e323-484a-8760-a97bea3c6238
+h
+java:S2129 " Remove this "String" constructor(šÉµÄøÿÿÿÿ8Ãæ®ÿŠ2J$b3d2bf7f-8bf0-4af8-9c6e-a65e9b06f825
+m	java:S106#"+Replace this use of System.out by a logger.(óü‰”8Åæ®ÿŠ2J$80995b6c-1afa-4ad5-afd9-d18e68d94806
+ƒ	java:S125'"<This block of commented-out lines of code should be removed.(ÓÏäûÿÿÿÿ8Ææ®ÿŠ2J$c945f4e1-ce8c-4686-976f-31997c2ba7a1
+m	java:S106*"+Replace this use of System.out by a logger.(ÿþ«Ä8Ææ®ÿŠ2J$d042664d-5d43-4add-8df9-482186b58ae0
+n
+java:S1172-"+Remove this unused method parameter "args".(û¦âë8Éæ®ÿŠ2J$a32d9b00-2345-4548-876c-4e278fdf15b2
+r	java:S106/"+Replace this use of System.out by a logger.(Û‚Úøÿÿÿÿ8Êæ®ÿŠ2J$61c5430e-309b-438e-bb78-afb5932d4b09
+
+java:S1128"7Remove this unused import 'java.util.stream.IntStream'.(ÙÉ½Ÿùÿÿÿÿ8Íæ®ÿŠ2J$b5799d0a-3fe7-40cc-9fdf-5bf38ce96300

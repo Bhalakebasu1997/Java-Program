@@ -1,0 +1,7 @@
+
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(÷ìæ”øÿÿÿÿ8¤üÉêŞ2J$64c5a500-a486-45ed-890e-ea09df36049d
+}
+java:S1172"5Remove these unused method parameters "arr1", "arr2".(€Âıÿÿÿÿ8áüÉêŞ2J$2063402d-12f4-4bb7-b817-ab469a89673e
+r	java:S106"+Replace this use of System.out by a logger.(à¨æùÿÿÿÿ8óüÉêŞ2J$fa7e34df-10e9-449a-9cb9-2afc1397a03b
+w
+java:S1128"/Remove this unused import 'sineriobasedques.I'.(ñîŒüÿÿÿÿ8÷üÉêŞ2J$7428e5da-97b2-45dc-8108-358159f495fe

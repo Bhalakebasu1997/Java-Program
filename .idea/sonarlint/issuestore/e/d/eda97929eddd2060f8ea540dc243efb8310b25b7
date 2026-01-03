@@ -1,0 +1,37 @@
+
+”	java:S101"MRename this class name to match the regular expression '^[A-Z][a-zA-Z0-9]*$'.(‘ôãÿÿÿÿÿ8íÉ¥õ1J$283d38d4-c3a3-48ce-91a9-9a4c0dd050e8
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(Çûÿÿÿÿ8ïÉ¥õ1J$e10c4756-2157-4d27-becd-2420f07e88ab
+“
+java:S3655#"PCall "Optional#isPresent()" or "!Optional#isEmpty()" before accessing the value.(Æß‹ˆ8‡Ê¥õ1J$63ed0e4e-6955-4468-9eb0-3f4e7aa82577
+“
+java:S3655$"PCall "Optional#isPresent()" or "!Optional#isEmpty()" before accessing the value.(óŠøµ8‡Ê¥õ1J$4864b12d-548b-450a-baa6-4d58b1732ff8
+z
+java:S1854*"7Remove this useless assignment to local variable "log".(Ôıî8‹Ê¥õ1J$3c53e9d8-43c0-4841-853c-d159e0046cfb
+{
+java:S1854$"8Remove this useless assignment to local variable "lit3".(óŠøµ8Æ¡‘¥õ1J$b98c6cf8-8919-4686-84db-3207298cece7
+{
+java:S1854#"8Remove this useless assignment to local variable "lit2".(Æß‹ˆ8‹Ê¥õ1J$af8b3fff-d477-4958-b624-3a939085f41a
+~	java:S125"<This block of commented-out lines of code should be removed.(¤²¢Î8Ê¥õ1J$b25fe0cb-abd3-4685-b532-0cb3d70f6988
+m	java:S106"+Replace this use of System.out by a logger.(ü•ß¢8Ê¥õ1J$9d62a91b-f233-4a4d-98a5-c8e466b45628
+m	java:S106"+Replace this use of System.out by a logger.(Ùõ—’8’Ê¥õ1J$20e40271-ce25-4c2c-b5e8-303381aaed24
+w
+java:S3631"/Use "Arrays.stream" instead of "Arrays.asList".(Àù»¶øÿÿÿÿ8“Ê¥õ1J$bfcdddfa-41dc-4194-8021-b29cd2d6be3b
+r	java:S106!"+Replace this use of System.out by a logger.(“¦•¶øÿÿÿÿ8”Ê¥õ1J$178ec50e-4e5e-4fb5-aa4f-c5fea8fa6401
+ƒ	java:S125 "<This block of commented-out lines of code should be removed.(æ“Ë±ÿÿÿÿÿ8”Ê¥õ1J$5da4c874-501f-4ee3-8f4d-ccb0253ee12c
+r
+java:S3631#"/Use "Arrays.stream" instead of "Arrays.asList".(Æß‹ˆ8”Ê¥õ1J$c4aa4777-ef0e-4d6b-ac25-ebb5c63bc14c
+l
+java:S1481#")Remove this unused "lit2" local variable.(Æß‹ˆ8–Ê¥õ1J$04e2e891-bd27-4a04-b39e-72b8bba74a60
+r
+java:S3631$"/Use "Arrays.stream" instead of "Arrays.asList".(óŠøµ8—Ê¥õ1J$251fc915-f498-4afd-b0b2-6762d459a7ee
+l
+java:S1481$")Remove this unused "lit3" local variable.(óŠøµ8Ú¡‘¥õ1J$ced4ae98-dd5e-4d4c-8815-c9d09ee6b9f6
+ƒ	java:S125%"<This block of commented-out lines of code should be removed.(´²Ô´ÿÿÿÿÿ8šÊ¥õ1J$b55278fc-c28d-4b50-a8e5-8a07b00ec13b
+w
+java:S3631'"/Use "Arrays.stream" instead of "Arrays.asList".(çÃ‡‚úÿÿÿÿ8™Ê¥õ1J$88d47505-90d5-4a2b-b0d1-c6d6dba91fa5
+r	java:S106("+Replace this use of System.out by a logger.(Çè¼Šûÿÿÿÿ8á‘¥õ1J$2ab0a00f-5037-4811-a9b8-8c14df178b79
+r
+java:S3631*"/Use "Arrays.stream" instead of "Arrays.asList".(Ôıî8›Ê¥õ1J$5b4f4582-f2e0-4607-ab89-c484f1e0cd60
+k
+java:S1481*"(Remove this unused "log" local variable.(Ôıî8œÊ¥õ1J$e354dbe9-da4d-41b2-8464-49426fca3e54
+~	java:S125,"<This block of commented-out lines of code should be removed.(ôÅß‘8œÊ¥õ1J$d50e8b06-aa2f-4aaa-9062-6ecf9fe9fed5

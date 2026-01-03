@@ -1,0 +1,24 @@
+
+t	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(Çûÿÿÿÿ
+z
+java:S1149("_Replace the synchronized class "StringBuffer" by an unsynchronized one such as "StringBuilder".(ì­ŠÜúÿÿÿÿ
+E	java:S106	"+Replace this use of System.out by a logger.(¦ıèªøÿÿÿÿ
+E	java:S106"+Replace this use of System.out by a logger.(²îÔóüÿÿÿÿ
+@	java:S106"+Replace this use of System.out by a logger.(§³¨û
+@	java:S106"+Replace this use of System.out by a logger.(¥˜Ì¬
+E	java:S106"+Replace this use of System.out by a logger.(Òƒä†ıÿÿÿÿ
+?	java:S106"+Replace this use of System.out by a logger.(ñÛ°P
+@	java:S106"+Replace this use of System.out by a logger.(ƒ¤ê¿
+@	java:S106"+Replace this use of System.out by a logger.(˜²Ìú
+@	java:S106"+Replace this use of System.out by a logger.(ã†ÖÉ
+@	java:S106"+Replace this use of System.out by a logger.(½®÷“
+E	java:S106"+Replace this use of System.out by a logger.(¼æşÍøÿÿÿÿ
+@	java:S106#"+Replace this use of System.out by a logger.(¦ÊÁÔ
+E	java:S106*"+Replace this use of System.out by a logger.(œ«âÅúÿÿÿÿ
+@	java:S106-"+Replace this use of System.out by a logger.(ãÜ‘”
+E	java:S1066"+Replace this use of System.out by a logger.(îØµüıÿÿÿÿ
+@	java:S1067"+Replace this use of System.out by a logger.(ã±º
+E	java:S1068"+Replace this use of System.out by a logger.(Øœ¿èıÿÿÿÿ
+@	java:S1069"+Replace this use of System.out by a logger.(ÿÈé¯
+@	java:S106>"+Replace this use of System.out by a logger.(Óèãª
+@	java:S106?"+Replace this use of System.out by a logger.(“ÏÜÜ

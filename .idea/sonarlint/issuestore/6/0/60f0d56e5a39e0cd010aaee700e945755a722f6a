@@ -1,0 +1,17 @@
+
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(ÙºÖ’ûÿÿÿÿ8‹öë¡õ1J$7a889bf8-199f-42af-9399-35b80712dee0
+ƒ
+java:S2259""@A "NullPointerException" could be thrown; "s7" is nullable here.(ç®øÔ8¢öë¡õ1J$f318df08-53e8-4c8a-bf8c-ed1662f6d03f
+§
+java:S1149"_Replace the synchronized class "StringBuffer" by an unsynchronized one such as "StringBuilder".(ì­ŠÜúÿÿÿÿ8²öë¡õ1J$92aa9c59-fcce-47a0-a60a-64f6f497e44b
+~	java:S125"<This block of commented-out lines of code should be removed.(±¸Ë”8¶öë¡õ1J$c58396df-3124-4173-9784-5e7c0d97d83b
+ƒ	java:S125"<This block of commented-out lines of code should be removed.(»Î¶Ñøÿÿÿÿ8¶öë¡õ1J$c30b91f1-4421-4d4a-8cf3-cdaa7c6bd1e3
+m	java:S106"+Replace this use of System.out by a logger.(ãÜ‘”8Çöë¡õ1J$a9605852-3de6-45ff-b4d0-5ca11f29b353
+ƒ	java:S125"<This block of commented-out lines of code should be removed.(æ ºšüÿÿÿÿ8Éöë¡õ1J$9cf1bd53-c5d9-44f9-8ce9-bc15527b89a2
+r	java:S106"+Replace this use of System.out by a logger.(œÎàëüÿÿÿÿ8Ëöë¡õ1J$689c4243-65c7-4075-9a2a-040aa73d3cdd
+m	java:S106""+Replace this use of System.out by a logger.(ç®øÔ8Íöë¡õ1J$a8f5daf9-4419-4f9e-8fe0-202d07e9f3e4
+ˆ
+java:S1858""E"s7" is already a string, there's no need to call "toString()" on it.(ç®øÔ8Ïöë¡õ1J$8ced04a5-bd0c-4336-8402-2a4d0428f4c3
+~	java:S125$"<This block of commented-out lines of code should be removed.(ŸØ§¥8Ïöë¡õ1J$3b1bf59c-8530-4e26-9d08-ed8f3bff8b82
+u
+java:S1128"-Remove this unused import 'java.util.Arrays'.(î–˜Éüÿÿÿÿ8Ñöë¡õ1J$49321b0d-dada-4bfa-b5dd-b3a1498a0e58

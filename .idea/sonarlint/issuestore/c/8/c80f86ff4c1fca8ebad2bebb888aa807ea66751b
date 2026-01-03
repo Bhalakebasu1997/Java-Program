@@ -1,0 +1,23 @@
+
+è	java:S101"MRename this class name to match the regular expression '^[A-Z][a-zA-Z0-9]*$'.(¥“√–8ñ¸Ø°‹2J$217383f0-31c8-4fe6-8b8c-042219783a43
+Y
+java:S4973"<Strings and Boxed types should be compared using "equals()".(∆àÖß8¸ç≥°‹2
+{
+java:S1854"8Remove this useless assignment to local variable "num2".(ê±¨â8ì˝Ø°‹2J$9567c691-c9d5-47ee-8ba1-17b4db658a23
+~	java:S125"<This block of commented-out lines of code should be removed.(å√ÙÎ8ö˝Ø°‹2J$92dbc95e-c85d-4f4e-879b-930959d03aa3
+l
+java:S1481")Remove this unused "num2" local variable.(ê±¨â8û˝Ø°‹2J$bd6d54a0-4490-40ba-bce6-d30a40fe26a2
+c
+java:S2129" Remove this "String" constructor(ÙÈÍí8É˛Ø°‹2J$99c55057-7c25-439b-a6b5-eb9c3501fb77
+m	java:S106"+Replace this use of System.out by a logger.(°·‘√8ç˛Ø°‹2J$4f215ff5-49d1-417b-b2f9-1a6e2e2caccf
+m	java:S106"+Replace this use of System.out by a logger.(∫‹∫¶8ê˛Ø°‹2J$dc2adbc8-1e2a-4a83-badb-61482597dc83
+ç
+java:S1764"JCorrect one of the identical sub-expressions on both sides of operator "/"(ãŒ∂ã8ï˛Ø°‹2J$a945131c-9bbe-4c26-813a-e016f833fed8
+É	java:S125"<This block of commented-out lines of code should be removed.(å±¶ó˘ˇˇˇˇ8õ˛Ø°‹2J$16438e6c-797e-4d27-b8f4-e851133b06fc
+~	java:S125"<This block of commented-out lines of code should be removed.(πﬂœ·8†˛Ø°‹2J$4e0adb1c-a160-4473-b0e6-add1a27d403e
+à
+java:S1612&"@Replace this lambda with method reference 'System.out::println'.(•©∑≠ˇˇˇˇˇ8®˛Ø°‹2J$2438ec0e-dd9a-442b-ac2a-d559dab6a6c3
+r	java:S106&"+Replace this use of System.out by a logger.(•©∑≠ˇˇˇˇˇ8¨˛Ø°‹2J$f8374001-9391-44c1-b49a-0c4bed7274eb
+r	java:S106-"+Replace this use of System.out by a logger.(Ì†¬ı¯ˇˇˇˇ8π˛Ø°‹2J$d88afa0a-2a83-46b3-98e6-19395fc74179
+r	java:S1065"+Replace this use of System.out by a logger.(èØ∞Ω˚ˇˇˇˇ8∆˛Ø°‹2J$3bb71a84-e7e2-4429-90ec-25202e748c4e
+~	java:S125F"<This block of commented-out lines of code should be removed.(‰äé∞8Œ˛Ø°‹2J$d90a884f-a059-49dc-8d9b-bd83a39b6115

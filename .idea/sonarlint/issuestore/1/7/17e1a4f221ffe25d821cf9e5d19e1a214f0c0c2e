@@ -1,0 +1,14 @@
+
+^
+java:S4973"<Strings and Boxed types should be compared using "equals()".(Ÿºï üÿÿÿÿ8¾Ò¢•2
+{	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(á²Œ˜úÿÿÿÿ8¾Ò¢•2
+W
+java:S1854"5Remove this useless assignment to local variable "t".(Ÿºï üÿÿÿÿ8”¿Ò¢•2
+L	java:S106"+Replace this use of System.out by a logger.(´‹¹öşÿÿÿÿ8™¿Ò¢•2
+T
+java:S3972	"7Move this "if" to a new line or add the missing "else".(•àà‚8š¿Ò¢•2
+L	java:S106
+"+Replace this use of System.out by a logger.(´‹¹öşÿÿÿÿ8›¿Ò¢•2
+H
+java:S1481"&Remove this unused "t" local variable.(Ÿºï üÿÿÿÿ8¿Ò¢•2
+X	java:S125"<This block of commented-out lines of code should be removed.(ñÒÛˆ8Ÿ¿Ò¢•2

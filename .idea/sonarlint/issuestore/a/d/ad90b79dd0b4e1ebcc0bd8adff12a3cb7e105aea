@@ -1,0 +1,24 @@
+
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(ÙºÖ’ûÿÿÿÿ8øšœ¢õ1J$16df091f-62cf-47e2-adce-a202ab98390b
+}
+java:S1854"5Remove this useless assignment to local variable "c".(€Ž§Ëøÿÿÿÿ8—›œ¢õ1J$9bffeed1-0604-434d-a5ce-7f6eeee8eced
+~
+java:S1854"6Remove this useless assignment to local variable "ch".(ÙÖÂŸúÿÿÿÿ8—›œ¢õ1J$b9e651b0-aab8-424e-9561-d059a509034c
+x
+java:S18542"5Remove this useless assignment to local variable "s".(¨…Ø«8—›œ¢õ1J$3774f52d-e36a-40f2-ba80-f7e4b04009da
+i
+java:S1481"&Remove this unused "c" local variable.(œÓ¾“8š›œ¢õ1J$caa52e31-3a13-47ac-a8ca-9e1a4fb59d1b
+ƒ	java:S125"<This block of commented-out lines of code should be removed.(öàµìúÿÿÿÿ8››œ¢õ1J$5efee1ba-9cfe-4db7-8870-447f6f520164
+r	java:S106"+Replace this use of System.out by a logger.(ªÓ¼áþÿÿÿÿ8›œ¢õ1J$de5ea671-961c-4fe4-ac93-10e06acee059
+~	java:S125"<This block of commented-out lines of code should be removed.(‚ð¦©8ž›œ¢õ1J$88c07521-7f70-42cf-9235-9242960e5db5
+o
+java:S1481"'Remove this unused "ch" local variable.(ÙÖÂŸúÿÿÿÿ8Ÿ›œ¢õ1J$8e032d57-66e5-4e6d-918d-36b2187526f5
+~	java:S125 "<This block of commented-out lines of code should be removed.(ºÑÅä8 ›œ¢õ1J$f4007c90-0caf-4b1e-8c5b-1071ebb36205
+~	java:S125&"<This block of commented-out lines of code should be removed.(ÿØÚ¡8 ›œ¢õ1J$d3e49def-fe0f-4b36-8918-ec596205af7b
+ƒ	java:S125*"<This block of commented-out lines of code should be removed.(ß–Ç»ÿÿÿÿÿ8 ›œ¢õ1J$13b51721-3f95-4477-af59-82f3dc75efc1
+i
+java:S14812"&Remove this unused "s" local variable.(¨…Ø«8¤›œ¢õ1J$f52363ef-3876-4f02-9185-ce9678272c19
+~	java:S1253"<This block of commented-out lines of code should be removed.(«Ï¨º8¥›œ¢õ1J$e5731083-e06f-416c-9c62-c974a8cf7219
+ƒ	java:S1256"<This block of commented-out lines of code should be removed.(åŠÂ¬þÿÿÿÿ8¥›œ¢õ1J$fde5f679-2f19-4fab-a5e7-0e4d7f158116
+u
+java:S1128"-Remove this unused import 'java.util.Arrays'.(î–˜Éüÿÿÿÿ8¦›œ¢õ1J$d9cdc0d6-2128-4b0c-9579-d71068888fb5

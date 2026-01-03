@@ -1,0 +1,9 @@
+
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(À‰™âùÿÿÿÿ8®Â¾ÒŒ2J$8671ce95-80ae-4ee0-8b48-f383ceb7dccc
+k
+java:S2095"NUse try-with-resources or close this "FileOutputStream" in a "finally" clause.(ñÛž×8«éÀ«”2
+m
+java:S2095"PUse try-with-resources or close this "ObjectOutputStream" in a "finally" clause.(«Þó°8¬éÀ«”2
+ƒ	java:S125"<This block of commented-out lines of code should be removed.(ÒÚóŠøÿÿÿÿ8‘Ã¾ÒŒ2J$2643397e-028b-4fbe-9b28-dc6b63afd566
+ƒ	java:S125"<This block of commented-out lines of code should be removed.(íüëÙþÿÿÿÿ8‘Ã¾ÒŒ2J$6ff75480-9923-4805-9922-37300e182b90
+m	java:S106!"+Replace this use of System.out by a logger.(¤Ã½8¥Ã¾ÒŒ2J$5eb850f9-022d-4115-8274-0e4613eefd4c

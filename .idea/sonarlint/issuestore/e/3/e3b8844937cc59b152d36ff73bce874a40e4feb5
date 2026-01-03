@@ -1,0 +1,7 @@
+
+ô	java:S127"XRefactor the code in order to not assign to this loop counter from within the loop body.(Ø¸£\8·ß¨åã2J$23cc3814-2be2-46e0-a19a-beac9e2140ec
+ú	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(ÅÖçﬂ8‰ß¨åã2J$183391f3-d8d3-4809-8c67-02f1cffa8bcd
+ã
+java:S5361"HReplace this call to "replaceAll()" by a call to the "replace()" method.(äΩ◊√8Ì®¨åã2J$b968f403-4969-449a-a948-2470333d1783
+~	java:S125"<This block of commented-out lines of code should be removed.(‡‚„8Ú®¨åã2J$267d7ee6-c4f2-4457-a3fe-5720614962ca
+r	java:S106("+Replace this use of System.out by a logger.(É˜ƒ•˝ˇˇˇˇ8˜®¨åã2J$2d7649ed-2185-4945-8c1e-5ea4f218b3b1

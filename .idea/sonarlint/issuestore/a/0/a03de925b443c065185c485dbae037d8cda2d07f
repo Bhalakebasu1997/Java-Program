@@ -1,0 +1,26 @@
+
+r
+java:S3740"/Provide the parametrized type for this generic.(Û±ñ„8éæ©£õ1J$d08d28ae-f8c4-4d63-8bb3-e8702667e3d2
+r
+java:S3740"/Provide the parametrized type for this generic.(Û±ñ„8êæ©£õ1J$32ad0ac0-2b9d-40a7-90ec-632c4932e79c
+r
+java:S3740!"/Provide the parametrized type for this generic.(‹¤·8œ²ñ‹2J$fcdf1f75-5788-4952-ab25-1467ef1f21fa
+r
+java:S3740!"/Provide the parametrized type for this generic.(‹¤·8œ²ñ‹2J$d621e17f-4787-4f6b-89e9-f5fa7079960e
+z
+java:S1854"7Remove this useless assignment to local variable "it3".(ÕĞÛ8ôÔô‹2J$1a8ac1a2-3d4e-4a4f-b5c0-a28ea0f96c6d
+~
+java:S1854!";Remove this useless assignment to local variable "hashMap".(‹¤·8ôÔô‹2J$271af623-436a-4b72-9496-8c7ac4a5834c
+ƒ	java:S125"<This block of commented-out lines of code should be removed.( û×¸ÿÿÿÿÿ8õæ©£õ1J$222ebaa4-1734-432f-a82f-b84d6c059d08
+k
+java:S1481"(Remove this unused "it3" local variable.(ÕĞÛ8øÔô‹2J$77741ad1-57ed-4411-99bf-c128ec669d29
+ƒ	java:S125"<This block of commented-out lines of code should be removed.(²À„µşÿÿÿÿ8ëò‹2J$d07c2e0a-4490-43ff-b483-79436864853b
+¡
+java:S3012"YUse "Arrays.copyOf", "Arrays.asList", "Collections.addAll" or "System.arraycopy" instead.(†“¼Àÿÿÿÿÿ8˜ßÔ£õ1J$5554db52-271f-4f3c-af6e-7006d49ca9f1
+œ
+java:S3012"YUse "Arrays.copyOf", "Arrays.asList", "Collections.addAll" or "System.arraycopy" instead.(å™ÉË8æœÕ£õ1J$379b8c7a-cbc3-4f0e-b489-6d89e054465e
+}	java:S125"<This block of commented-out lines of code should be removed.(ñ´›48Å¦¬£õ1J$105cc0a8-57c6-4e06-922c-c87e9c9e0736
+o
+java:S1481!",Remove this unused "hashMap" local variable.(‹¤·8€Õô‹2J$74970ea7-e812-4398-b530-2404354cc20d
+m	java:S106'"+Replace this use of System.out by a logger.(¦¨¹8ç›«£õ1J$9bcff9ad-29a9-46c3-aa71-e4e0417399a6
+~	java:S125""<This block of commented-out lines of code should be removed.(Ì÷‰¹8‚Õô‹2J$bace8bd6-d8d6-434d-822b-4c40f6bb7322

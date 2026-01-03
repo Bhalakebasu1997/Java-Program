@@ -1,0 +1,30 @@
+
+œ
+java:S2293
+"YReplace the type specification in this constructor call with the diamond operator ("<>").(æÄÚ8Â¤ÍÏ2J$5e5babc2-1d8c-45f4-b2e4-18f893f52eb6
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(Çûÿÿÿÿ8È¤ÍÏ2J$9073c6ea-62ec-498c-b9d9-1782fc0400f0
+{
+java:S1854("8Remove this useless assignment to local variable "valu".(¯õ‹Ö8ÿ¤ÍÏ2J$977107da-0b6d-4bcd-9d0e-ea851aaf7043
+~	java:S125"<This block of commented-out lines of code should be removed.(ÅÃÂß8¡¥ÍÏ2J$229d2ec1-9853-47ec-a6fb-d309f460c359
+l	java:S106"+Replace this use of System.out by a logger.(úºÅ 8§¥ÍÏ2J$f025b85d-a3ef-49ce-8e3a-ae094a9b873d
+r	java:S106"+Replace this use of System.out by a logger.(ã¿¢Ôùÿÿÿÿ8¨¥ÍÏ2J$e6121c37-9483-4205-8c0e-276422e63910
+m	java:S106"+Replace this use of System.out by a logger.(¨ à8©¥ÍÏ2J$a7a3794b-ee6c-4d05-96d2-e77f9a0042ed
+ƒ	java:S125 "<This block of commented-out lines of code should be removed.(æÑ£Åøÿÿÿÿ8«¥ÍÏ2J$35f08e52-be26-40ac-b3f9-e66fd4bea70a
+m	java:S106#"+Replace this use of System.out by a logger.(£ï¿8®¥ÍÏ2J$162e6dbc-72c9-4494-9afa-280c2318b28b
+ƒ	java:S125""<This block of commented-out lines of code should be removed.(¥—Ë¯ùÿÿÿÿ8®¥ÍÏ2J$1c945b2a-36c9-42a4-afdb-d6e29a5a88e6
+l
+java:S1481(")Remove this unused "valu" local variable.(¯õ‹Ö8¹¥ÍÏ2J$975f8332-0f21-4803-a862-f9471a9dbd5a
+r	java:S106+"+Replace this use of System.out by a logger.(‚é€Şûÿÿÿÿ8»¥ÍÏ2J$25bc7658-a056-4949-a1c3-6bbeb0886bd2
+m	java:S106."+Replace this use of System.out by a logger.(·Í—8¼¥ÍÏ2J$f98da6c1-91aa-425d-98a4-8431c7b57002
+m	java:S1062"+Replace this use of System.out by a logger.(ÿÌªĞ8¾¥ÍÏ2J$7a9d20af-0764-4da5-883d-3db305d3eb00
+r	java:S1065"+Replace this use of System.out by a logger.(êòÂšıÿÿÿÿ8¿¥ÍÏ2J$1e7f47b3-598c-4d8a-a2ca-57ccd9b70054
+s
+java:S22016"+The return value of "collect" must be used.(©õÎîøÿÿÿÿ8¾åîê‘2J$d92bb59b-eef4-4733-a256-879c7f61914e
+•
+java:S62049"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(‚ôÓÈ8Ç¥ÍÏ2J$631a4da7-910d-4400-b02e-3ed1b3dc655a
+r	java:S106:"+Replace this use of System.out by a logger.(ÜŞÿúıÿÿÿÿ8Ê¥ÍÏ2J$f77b194e-78ba-4154-96ed-efdd968befb7
+r	java:S106="+Replace this use of System.out by a logger.(æ¨¤šøÿÿÿÿ8Ì¥ÍÏ2J$bf114773-3619-49be-8d2f-e2962633a93b
+m	java:S106@"+Replace this use of System.out by a logger.(¢¬ê«8Ğ¥ÍÏ2J$930f53f1-62bb-44c4-95c1-d91cf94f235b
+r	java:S106E"+Replace this use of System.out by a logger.(Å­Ëİúÿÿÿÿ8Ó¥ÍÏ2J$bbac92cd-1c10-402f-a03a-cba4678c5c95
+w
+java:S1128"4Remove this unused import 'java.util.stream.Stream'.(ó÷”8Ú¥ÍÏ2J$12f5f2d4-6d56-4f51-8760-ef9dc8638691

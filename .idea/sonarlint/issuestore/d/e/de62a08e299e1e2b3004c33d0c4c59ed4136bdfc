@@ -1,0 +1,8 @@
+
+d
+java:S1643"Use a StringBuilder instead.(Ò™Æÿÿÿÿÿ8Çâºëî1J$e90453fe-2047-480b-bf2e-2442c914b800
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(Çûÿÿÿÿ8ì­ºëî1J$d2257cc2-2e86-4397-91ed-635f743cac97
+m	java:S106"+Replace this use of System.out by a logger.(Àà‚Û8®ºëî1J$2aeed269-ad90-44c1-a590-4ba2334135f5
+~	java:S125	"<This block of commented-out lines of code should be removed.(‘ü£«8ùöÂ¢õ1J$adbc9c2a-4fb2-4b94-920e-e3b0265aa4e8
+ƒ	java:S125"<This block of commented-out lines of code should be removed.(Îğ²ˆúÿÿÿÿ8„®ºëî1J$8a1b41ef-4de9-44d7-9259-28e2c218f917
+r	java:S106"+Replace this use of System.out by a logger.(À†éëıÿÿÿÿ8†®ºëî1J$b442edb1-2d69-482c-83a5-a2e0381ca412

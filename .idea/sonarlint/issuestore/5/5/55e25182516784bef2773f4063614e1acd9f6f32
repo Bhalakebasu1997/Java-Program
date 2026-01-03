@@ -1,0 +1,12 @@
+
+”	java:S101"MRename this class name to match the regular expression '^[A-Z][a-zA-Z0-9]*$'.(ß©íÙúÿÿÿÿ8Ë¡§‹‹2J$4c6dbc79-a5e0-469d-8a1f-28febe11d73c
+œ	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(…ß8Ì¡§‹‹2J$35211859-538b-4e24-8b4a-7282d7514359
+§
+java:S1149"_Replace the synchronized class "StringBuffer" by an unsynchronized one such as "StringBuilder".(ì­ŠÜúÿÿÿÿ8ã¡§‹‹2J$53608f61-d6d4-47c7-842a-824134d55ff6
+ˆ
+java:S1854"@Remove this useless assignment to local variable "stringBuffer".(ì­ŠÜúÿÿÿÿ8å¡§‹‹2J$ba1d593e-6fda-4aa0-a5e8-500963bfd329
+m	java:S106"+Replace this use of System.out by a logger.(ŞªÏ8é¡§‹‹2J$baf215c1-e031-492c-b70a-6dac4163837c
+m	java:S106"+Replace this use of System.out by a logger.(’ıÙ†8î¡§‹‹2J$ba4bfcbb-25e4-42f7-a56e-4873869a70c8
+y
+java:S1481"1Remove this unused "stringBuffer" local variable.(ì­ŠÜúÿÿÿÿ8ï¡§‹‹2J$389ae7c1-5c68-48a3-ab08-44d5b31d2f2e
+r	java:S106"+Replace this use of System.out by a logger.(êäª¿üÿÿÿÿ8ùİ§‹‹2J$52177877-f1e9-4f65-ad18-c2d30b4c7ecf

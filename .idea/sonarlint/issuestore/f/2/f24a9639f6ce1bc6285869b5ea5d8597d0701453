@@ -1,0 +1,15 @@
+
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(ÙºÖ’ûÿÿÿÿ8ÝÓ§¢õ1J$d26b4f22-dab3-41b2-8fe1-97a1d237ae76
+•
+java:S3008	"RRename this field "Integer" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ËÎ–«8íÓ§¢õ1J$4e88c79d-c1a7-42ce-82cb-8877eb25fe71
+~	java:S125"<This block of commented-out lines of code should be removed.(‘Üã«8öÓ§¢õ1J$e8e4f22a-f914-467e-8fd8-4155ab234d16
+ƒ	java:S125"<This block of commented-out lines of code should be removed.(¾ãÖùýÿÿÿÿ8÷Ó§¢õ1J$87f81b2f-9ae4-4636-87fb-a3b41e16ab27
+ƒ	java:S125"<This block of commented-out lines of code should be removed.(Ö«€éûÿÿÿÿ8÷Ó§¢õ1J$b037e43f-3a3c-450c-9021-afea77762745
+š
+java:S6204"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(çï§üÿÿÿÿ8øÓ§¢õ1J$59dafaa5-dbb0-4d25-a919-3695a4a3dcfa
+r	java:S106"+Replace this use of System.out by a logger.(š—“¿ÿÿÿÿÿ8üÓ§¢õ1J$7e915b09-3783-418c-9a7f-790840fbf1a2
+r	java:S106 "+Replace this use of System.out by a logger.(´‹¹öþÿÿÿÿ8‚Ô§¢õ1J$f847d401-676d-4696-9c3f-25892acf5bad
+r	java:S106$"+Replace this use of System.out by a logger.(æ¨¤šøÿÿÿÿ8¢š¨¢õ1J$c93ff1d8-2e20-4d50-9d25-9c6fe4845fd9
+r	java:S106%"+Replace this use of System.out by a logger.(É±¹Ôùÿÿÿÿ8˜ùÖ¥Ü2J$84945af7-04f9-4206-8850-b79d887fda13
+n
+java:S1068	"+Remove this unused "Integer" private field.(ËÎ–«8„Ô§¢õ1J$49ad89be-2422-4bb0-b038-d73aec7f24d0

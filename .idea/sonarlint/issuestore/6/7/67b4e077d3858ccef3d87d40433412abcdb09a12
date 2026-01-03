@@ -1,0 +1,12 @@
+
+V
+java:S1220""Move this file to a named package.J$a284f33b-0311-4dc7-bdc0-91a91afe88ff
+Ú
+java:S6548"˜A Singleton implementation was detected. Make sure the use of the Singleton pattern is required and the implementation is the right one for the context.(¤¢¤şÿÿÿÿJ$6cc57b54-8530-4557-b4b3-d6ce1331ef0b
+u
+java:S2168"9Remove this dangerous instance of double-checked locking.(‚ÎÛJ$8d711e24-4d92-4599-9780-266250144ed8
+
+java:S2975 "SRemove this "clone" implementation; use a copy constructor or copy factory instead.(¯áÑëJ$10535d84-9c65-4594-a557-4deadad81c31
+w	java:S125!"<This block of commented-out lines of code should be removed.(éşÚ–J$f771f39e-41dd-41a4-8879-b11134eda857
+„
+java:S1182 "HUse super.clone() to create and seed the cloned instance to be returned.(¯áÑëJ$5f60d567-0eae-4e33-ba04-4cc4872ba6a2

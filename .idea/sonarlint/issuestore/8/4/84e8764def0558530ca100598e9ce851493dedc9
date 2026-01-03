@@ -1,0 +1,10 @@
+
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(æí›Øıÿÿÿÿ8Ìù‚úÛ2J$9d9ff24b-7f0c-41a3-86ea-8bfc65c8dc34
+j
+java:S1481"'Remove this unused "l1" local variable.(Æ•š8¯ü‚úÛ2J$3aab828b-9b2a-4c59-8c20-2387e7d1f574
+m	java:S106"+Replace this use of System.out by a logger.(ÂöüÌ8·ü‚úÛ2J$75b92622-6675-46b1-b127-04c030ac131a
+]	java:S125"<This block of commented-out lines of code should be removed.(³´’¢øÿÿÿÿ8“†úÛ2
+u
+java:S1128"-Remove this unused import 'java.util.Arrays'.(î–˜Éüÿÿÿÿ8¾ü‚úÛ2J$a8029929-7892-4d5f-b4b6-4424dc8e7815
+p
+java:S1128".Remove this unused import 'java.util.HashSet'.(Ê‚êX8Àü‚úÛ2J$f0e2d117-46e0-4462-8150-67768ffbcab8

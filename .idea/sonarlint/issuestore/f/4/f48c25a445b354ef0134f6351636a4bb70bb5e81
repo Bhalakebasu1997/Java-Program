@@ -1,0 +1,7 @@
+
+œ	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(™Êíò8’“¸ÂŞ2J$94451f6a-3be6-4e7c-bb5e-17821c09b10e
+l	java:S106"+Replace this use of System.out by a logger.(ÛğØ?8”¸ÂŞ2J$12a494d6-b4d5-4e1c-b18c-d5aaf6cd7097
+g
+java:S1659"Declare "m" on a separate line.(ÿôÒÜÿÿÿÿÿ8§”¸ÂŞ2J$7ee7ac56-7746-4eb7-a85e-8edf95adc788
+†
+java:S1659">Declare "j" and all following declarations on a separate line.(ãäÚ‘üÿÿÿÿ8ª”¸ÂŞ2J$6b027e00-78c0-43b8-bc98-de160877169a

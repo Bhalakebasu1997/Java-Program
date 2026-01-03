@@ -1,0 +1,16 @@
+
+”	java:S101""MRename this class name to match the regular expression '^[A-Z][a-zA-Z0-9]*$'.(Ó¼›øùÿÿÿÿ8ÅÎæØò1J$aad9717e-3ac8-4940-83a4-11a1b282eae9
+œ	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(ÈËÈ¬8ÈÎæØò1J$835305ec-9de3-40ea-b215-790cafd70539
+r	java:S106"+Replace this use of System.out by a logger.(Õ²é—ÿÿÿÿÿ8æÎæØò1J$09acee5a-9f2f-43fb-8dfa-9b6a52768078
+m	java:S106
+"+Replace this use of System.out by a logger.(ÀªÅÈ8öÎæØò1J$7507c52b-ea0f-4239-ac07-7f46382c5dac
+j
+java:S1172"(Remove this unused method parameter "x".(¸Â˜78¾‘ƒ‹2J$fdbab2cb-ef56-4adb-a7c9-2c6f016b6227
+m	java:S106"+Replace this use of System.out by a logger.(À Œº8¤£‚‹2J$8cd10d3a-790b-46e2-b8ab-b41477f1c1da
+r	java:S106"+Replace this use of System.out by a logger.(”üœÿÿÿÿÿ8Şá‚‹2J$a82c9dac-b079-4f37-a3af-29fcd30c1973
+m	java:S106"+Replace this use of System.out by a logger.(ÍüÊ™8Ã‘ƒ‹2J$97c54434-2601-4012-8b2a-31994d37c61c
+S
+java:S1854)"6Remove this useless assignment to local variable "b1".(‚µ’8÷â²‹2
+D
+java:S1481)"'Remove this unused "b1" local variable.(‚µ’8úâ²‹2
+~	java:S125*"<This block of commented-out lines of code should be removed.(îÔèÛ8ş›®‹2J$8c2a417f-85a5-44f4-a273-6b0e7cadacaf

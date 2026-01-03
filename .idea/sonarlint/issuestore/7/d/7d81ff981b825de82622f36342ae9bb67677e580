@@ -1,0 +1,13 @@
+
+o	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(¥õ³œ
+P
+java:S1161	":Add the "@Override" annotation above this method signature(“–ış
+@	java:S106"+Replace this use of System.out by a logger.(İü‰±
+t
+java:S2142"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(”ı¾
+E	java:S106"+Replace this use of System.out by a logger.(¨¶ÑÍşÿÿÿÿ
+Œ
+java:S1130"wRemove the declaration of thrown exception 'java.lang.InterruptedException', as it cannot be thrown from method's body.(º™Ú7
+E	java:S106"+Replace this use of System.out by a logger.(…—Œ€ùÿÿÿÿ
+@	java:S106"+Replace this use of System.out by a logger.(¯ÖÙó
+E	java:S106"+Replace this use of System.out by a logger.(›Û”òùÿÿÿÿ

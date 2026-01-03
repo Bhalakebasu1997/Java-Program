@@ -1,0 +1,18 @@
+
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(á²Œ˜úÿÿÿÿ8Ùä™Œ•2J$d45c5029-1651-4251-baa6-8cebc66a46b3
+i
+java:S1659"!Declare "st2" on a separate line.(‚éşûÿÿÿÿ8øä™Œ•2J$65b30abc-2ec3-4f85-9b64-a93f83effb3c
+g
+java:S1659	"Declare "j" on a separate line.(×ËèÜøÿÿÿÿ8øä™Œ•2J$4e8d760a-4c5b-40be-9f10-33ef7d039d69
+m	java:S106"+Replace this use of System.out by a logger.(†°èÙ8ıä™Œ•2J$53cffd15-d8bc-4b15-adc6-0566c4f5d70b
+m	java:S106"+Replace this use of System.out by a logger.(êÀùí8ÿä™Œ•2J$107d8218-6fde-4fb6-9942-d14f316e1d1b
+m	java:S106"+Replace this use of System.out by a logger.(ÿúı¶8€å™Œ•2J$c7bea218-5dd5-4187-9641-633aec4e0e78
+m	java:S106"+Replace this use of System.out by a logger.(‡Ù¦æ8‚å™Œ•2J$d646e828-ccf4-4811-9c98-9903a0e8749e
+m	java:S106"+Replace this use of System.out by a logger.(¤’¤ 8‡šŒ•2J$929949ee-c8cf-4149-baea-d282a6562170
+r	java:S106"+Replace this use of System.out by a logger.(ÏÕ¨şÿÿÿÿ8ôí›Œ•2J$04e71792-1dc6-4caa-be39-7ced5fd865a1
+l	java:S106"+Replace this use of System.out by a logger.(ÅŞŞ8€ÕŒ•2J$8831e9c7-4ba3-47e9-bd86-f7d49440f0c1
+}	java:S125"<This block of commented-out lines of code should be removed.(„ñ˜G8ÎÎ¢Œ•2J$c44b42b7-7981-4908-b8a2-855e3aff0f9c
+~	java:S125"<This block of commented-out lines of code should be removed.(­¤ğÈ8¬‰µŒ•2J$4429d3fe-3f5c-4b09-80ef-a3ff6742b6bb
+D
+java:S1481"'Remove this unused "ir" local variable.(³¦¯ô8ò ÍŒ•2
+W	java:S125"<This block of commented-out lines of code should be removed.(ÜÈ°l8ò ÍŒ•2

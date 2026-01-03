@@ -1,0 +1,6 @@
+
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(òøÈÕıÿÿÿÿ8ˆ¾ÜŞ2J$29ff1688-5c93-432a-9d38-9db15a282bb9
+r	java:S106"+Replace this use of System.out by a logger.(éĞ«şÿÿÿÿ8ß¾ÜŞ2J$d8905db7-7dd0-4756-ba57-69e566984c5b
+ƒ	java:S125""<This block of commented-out lines of code should be removed.(Èó¹ˆÿÿÿÿÿ8é¾ÜŞ2J$a771eb1f-481e-48ef-8afc-079674fd5b38
+
+java:S1128"7Remove this unused import 'java.util.stream.IntStream'.(ÙÉ½Ÿùÿÿÿÿ8í¾ÜŞ2J$8860a586-dbd7-440e-83a8-0a3f98793a9d

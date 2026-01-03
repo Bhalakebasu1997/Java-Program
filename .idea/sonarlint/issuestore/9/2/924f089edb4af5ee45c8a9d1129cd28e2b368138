@@ -1,0 +1,21 @@
+
+V
+java:S1220""Move this file to a named package.J$f09aced3-a411-4ded-85e7-50a308219528
+»
+java:S1130
+"Remove the declaration of thrown exception 'java.lang.CloneNotSupportedException' which is a subclass of 'java.lang.Exception'.(Ø°ÈÐJ$1ec2df0e-2e15-4104-b072-acc3c00ed1cd
+k	java:S106"+Replace this use of System.out by a logger.(ü˜¸ßýÿÿÿÿJ$d818e345-1390-4fad-b325-a6bad74a67bd
+|	java:S125"<This block of commented-out lines of code should be removed.(š½§”ÿÿÿÿÿJ$7fa4864a-84bd-4993-82d7-c2df77fa1116
+w	java:S125"<This block of commented-out lines of code should be removed.(Æ½Û·J$5d3df4fc-07cf-450c-9119-f105150612db
+|	java:S125"<This block of commented-out lines of code should be removed.(ó†¾ýÿÿÿÿJ$830714ff-4dbd-4df3-8b68-f71ac22b16f0
+w	java:S125#"<This block of commented-out lines of code should be removed.(»å’°J$5585597a-106d-458d-bde7-140e8dafcb28
+|	java:S125*"<This block of commented-out lines of code should be removed.(–ÎšàøÿÿÿÿJ$7f9a344c-3d19-4207-aba0-293c85f3d536
+k	java:S1066"+Replace this use of System.out by a logger.(Ø†Ë™üÿÿÿÿJ$afafa9a1-7903-4995-a776-d0d92a1debc1
+p
+java:S1128"4Remove this unused import 'java.io.FileInputStream'.(˜³ÉÓJ$a748daed-4dd6-42d9-8890-760a5369fec9
+p
+java:S1128"5Remove this unused import 'java.io.FileOutputStream'.(˜«ªgJ$d30e402b-458c-42ba-816f-1bf58fe5a834
+r
+java:S1128"6Remove this unused import 'java.io.ObjectInputStream'.(ÉæéœJ$91bd1beb-b8ac-40b4-aea2-90b41934f6a1
+x
+java:S1128"7Remove this unused import 'java.io.ObjectOutputStream'.(é»ÓºûÿÿÿÿJ$5b46cdc1-2a04-49cc-9174-a20d6a902fda

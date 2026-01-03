@@ -1,0 +1,13 @@
+
+t	java:S127"XRefactor the code in order to not assign to this loop counter from within the loop body.(Ì‚ˆÌ8Ñ™Ş2
+>
+java:S1643"Use a StringBuilder instead.(÷ì‰‚ıÿÿÿÿ8ß™Ş2
+”	java:S101"MRename this class name to match the regular expression '^[A-Z][a-zA-Z0-9]*$'.(˜³ÛÒıÿÿÿÿ8¨¿ºúÛ2J$34b0a019-298a-4cbc-a263-18baaba9d4ed
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(æí›Øıÿÿÿÿ8º¿ºúÛ2J$c0080fe4-3abb-43ff-8410-78249630b2b4
+m	java:S106"+Replace this use of System.out by a logger.(ì¸„ı8³ÃºúÛ2J$76969324-88ad-4192-9452-230f2aed0383
+l	java:S106"+Replace this use of System.out by a logger.(œ™À8„ÉúÛ2J$41d3faeb-5c17-4b4e-bcab-eb3dad37afda
+]	java:S125"<This block of commented-out lines of code should be removed.(ÔËŒ´ÿÿÿÿÿ8–®™Ş2
+m	java:S106"+Replace this use of System.out by a logger.(üí×Â8ó¬ã˜Ş2J$374551b1-11cf-476d-98e8-02c3ada9a901
+ƒ	java:S125"<This block of commented-out lines of code should be removed.(öŸÏëıÿÿÿÿ8Ğ×ÓúÛ2J$6b3dd21d-ad07-479a-8e82-e383387f62cd
+u
+java:S1128"-Remove this unused import 'java.util.Arrays'.(î–˜Éüÿÿÿÿ8ÌÃºúÛ2J$9131915d-9757-46af-8ba3-bbdbc32fcf2d

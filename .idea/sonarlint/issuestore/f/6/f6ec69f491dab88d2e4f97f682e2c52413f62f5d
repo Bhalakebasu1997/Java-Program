@@ -1,0 +1,10 @@
+
+š	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(”àä“ÿÿÿÿÿJ$6bf0ac46-8c83-4dbc-87e5-d4674f4edfb6
+k	java:S106"+Replace this use of System.out by a logger.(¨äµüÿÿÿÿJ$181a169a-a49f-4268-8746-ac4286e3b158
+{
+java:S1612":Replace this lambda with method reference 'Entry::getKey'.(Ç¹ÃùÿÿÿÿJ$6fe7b5ed-80a7-4109-8a94-091ed5cce84c
+f	java:S106"+Replace this use of System.out by a logger.(ÁÃëÜJ$003b2f8a-7082-4fc9-abce-c3848f26825b
+t
+java:S6204"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(Š½ÿÿÿÿÿ8—Îà—Ş2
+f	java:S106"+Replace this use of System.out by a logger.(ÍŠËJ$6d593019-1c9a-46d6-97aa-d9b38baef0f8
+L	java:S106"+Replace this use of System.out by a logger.(¹¦…‡úÿÿÿÿ8‚Ïà—Ş2

@@ -1,0 +1,16 @@
+
+k
+java:S3740"/Provide the parametrized type for this generic.(Ù„õªJ$e53cc25a-c041-4447-a4e4-26a2b7cb7aff
+k
+java:S3740"/Provide the parametrized type for this generic.(Ù„õªJ$39afa1d6-c86a-4a6a-86f4-26bc1c1c7e8c
+	java:S101
+"MRename this class name to match the regular expression '^[A-Z][a-zA-Z0-9]*$'.(Òáê®üÿÿÿÿJ$fd4c7a54-48ce-4286-a0e8-70b5100a68c7
+š	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(”àä“ÿÿÿÿÿJ$91267d13-e066-4c44-823d-482e6bb742bd
+
+java:S6204"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(œĞÊµJ$8bec4124-c1ba-439a-9dc5-c4698cdbd430
+
+java:S6204"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(ö®™´J$c53d1573-b9de-4cfc-bc6e-659748dd6854
+k	java:S106 "+Replace this use of System.out by a logger.(É™ÊùÿÿÿÿJ$ed2434ef-b49e-4cd7-bf87-d794dc088b9c
+|	java:S125""<This block of commented-out lines of code should be removed.(Ö·ÁÀşÿÿÿÿJ$de5c4406-9dec-43e2-9f9d-d4b6f945fd23
+k	java:S1064"+Replace this use of System.out by a logger.(š—“¿ÿÿÿÿÿJ$91038f66-5566-4d51-bb5a-e7e59a0ab1ea
+f	java:S1069"+Replace this use of System.out by a logger.(©šŒ•J$32eec776-5d46-4921-9c6b-3eec4a397aeb

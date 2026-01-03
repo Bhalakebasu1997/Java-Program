@@ -1,0 +1,6 @@
+
+“	java:S117"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ÊýÓ©8½¸ÔæÞ2J$23ae4477-1666-4d9b-8c5c-f7b1c4ca5e85
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(ÉÝ“‡ûÿÿÿÿ8Å¸ÔæÞ2J$8d160ad8-66e3-4a57-9233-27d0f481014a
+r	java:S106"+Replace this use of System.out by a logger.(Ø­ïÐÿÿÿÿÿ8‚ºÔæÞ2J$93b6c01e-f6f5-4b43-9178-0d5b1958284e
+i
+java:S1659"!Declare "sum" on a separate line.(Ìšíþýÿÿÿÿ8ŽºÔæÞ2J$53368c71-ccaa-4582-b1b0-65d15241be3b

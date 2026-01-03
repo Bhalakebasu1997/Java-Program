@@ -1,0 +1,21 @@
+
+r
+java:S37402"/Provide the parametrized type for this generic.(Ù„õª8£°Ø¥õ1J$280cd654-39be-4fc5-a58a-d4ad6e201f48
+r
+java:S37402"/Provide the parametrized type for this generic.(Ù„õª8¤°Ø¥õ1J$0cb27676-3ead-4601-83c4-b181432441b3
+¡
+java:S2293N"YReplace the type specification in this constructor call with the diamond operator ("<>").(Šñ¹¸ÿÿÿÿÿ8¥°Ø¥õ1J$84d7c3e6-a11e-481d-a137-738db126e4d6
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(ŽÇžžûÿÿÿÿ8¦°Ø¥õ1J$3182c457-5279-4e10-9be7-4a4167606f45
+§
+java:S11491"_Replace the synchronized class "StringBuffer" by an unsynchronized one such as "StringBuilder".(ì­ŠÜúÿÿÿÿ8Õ²Ø¥õ1J$344a08aa-eefa-47c8-b9ed-ef447c362c1c
+ƒ	java:S125"<This block of commented-out lines of code should be removed.(õùöôøÿÿÿÿ8Ú²Ø¥õ1J$6e04b2bd-0a7a-4ef6-b926-e97177cfd87a
+~	java:S125"<This block of commented-out lines of code should be removed.(µ¢î¯8Ú²Ø¥õ1J$ce1a9348-a852-4e50-bd4f-8582f29070d4
+~	java:S1250"<This block of commented-out lines of code should be removed.(ó–Éª8Û²Ø¥õ1J$75784842-b703-4063-809b-9207e447ae3e
+~	java:S1254"<This block of commented-out lines of code should be removed.(›æ’‹8Þ²Ø¥õ1J$9a0d0963-9b52-4e83-8869-b44c8ef62cd6
+m	java:S106B"+Replace this use of System.out by a logger.(ãÜ‘”8à²Ø¥õ1J$b8697169-126c-4827-a711-32aa8b0c2bf9
+~	java:S125F"<This block of commented-out lines of code should be removed.(¨ÈÆÇ8á²Ø¥õ1J$381dd828-c608-4a77-8b54-322c699cffb8
+~	java:S125Q"<This block of commented-out lines of code should be removed.(ÃžÊÐ8â²Ø¥õ1J$fb189795-9005-45a8-b676-d973f2eeacca
+m	java:S106^"+Replace this use of System.out by a logger.(æÆ¬š8å²Ø¥õ1J$5a317169-beef-4574-85df-5956b22ac5f7
+ƒ	java:S125b"<This block of commented-out lines of code should be removed.(ë¯åêøÿÿÿÿ8æ²Ø¥õ1J$e7505292-8a91-4f81-8000-6af38d87003b
+ƒ
+java:S1128"@Remove this unused import 'javax.swing.text.html.parser.Entity'.(Û‡Ð‘8ç²Ø¥õ1J$d74993b2-28da-4481-94cf-4a7a58ede880

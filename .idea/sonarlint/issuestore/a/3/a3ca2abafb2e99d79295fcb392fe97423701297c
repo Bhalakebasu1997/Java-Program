@@ -1,0 +1,16 @@
+
+p
+java:S3740"/Provide the parametrized type for this generic.(þã×ÁûÿÿÿÿJ$6d32007d-d4e0-43a6-8c10-cba57522a29a
+ˆ	java:S101"MRename this class name to match the regular expression '^[A-Z][a-zA-Z0-9]*$'.(À‡›çJ$16b655e0-4678-4bb5-99d1-81678f827f58
+k
+java:S1197"*Move the array designators [] to the type.(÷·°‰ýÿÿÿÿJ$c6a251e0-aad5-4e1e-98b7-8612f36370b5
+f
+java:S1197"*Move the array designators [] to the type.(ïÎÍúJ$43777108-437f-452a-933a-c49655ccc251
+|	java:S125"<This block of commented-out lines of code should be removed.(®ÈÃÍýÿÿÿÿJ$2bfa8833-a1a3-4fc8-8f97-81196a2edb98
+k	java:S106"+Replace this use of System.out by a logger.(¤¸¤ûÿÿÿÿJ$e5c5999c-3122-41b7-bdd1-0ced85d55b9a
+n
+java:S1128"-Remove this unused import 'java.util.Arrays'.(î–˜ÉüÿÿÿÿJ$e4436019-e3fc-4cec-aaf7-f44cf6da4657
+i
+java:S1128".Remove this unused import 'java.util.HashSet'.(Ê‚êXJ$2148501d-9542-4511-b8ad-ec70c73058f5
+l
+java:S1128"+Remove this unused import 'java.util.List'.(Õë±ÄøÿÿÿÿJ$4e2c2adb-f5b4-40ff-a21e-17c60420e371
